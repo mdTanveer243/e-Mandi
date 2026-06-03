@@ -1,5 +1,3 @@
-import sys
-sys.stdout.reconfigure(line_buffering=True)
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routers import predict, best_time, recommend
